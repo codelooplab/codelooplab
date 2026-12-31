@@ -1,143 +1,95 @@
-<!-- ================= HEADER ================= -->
+<!-- ================= PROFESSIONAL HEADER ================= --><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E3A5F,100:0891B2&height=200&section=header&text=CodeLoopLab&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=LEARN%20%7C%20BUILD%20%7C%20GROW&descAlignY=60&descSize=18" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+CodeLoopLab!;Student+%7C+Aspiring+Developer;Learning+Java+%26+Python;Exploring+Technology+%26+Programming" alt="Typing SVG" /></div>---
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=200&section=header&text=CodeLoopLab&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Learn%20%7C%20Build%20%7C%20Grow&descAlignY=58&descSize=18" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Hello%2C+Welcome+to+CodeLoopLab!;Student+%7C+Aspiring+Software+Developer;Learning+Java+%26+Python;Building+Ideas+Into+Code" alt="Typing SVG" />
-
-</div>
-
----
-
-<!-- ================= ABOUT ME ================= -->
-
-## 👨‍💻 About Me
+👨‍💻 About Me
 
 Hello! Welcome to my GitHub profile.
 
-I'm a student and aspiring software developer passionate about programming, technology, and problem-solving.
+I'm a student exploring Computer Science and aspiring to become a software developer. I'm interested in programming, technology and problem-solving.
 
-- 🎓 Student exploring Computer Science.
-- 🌱 Currently learning **Java and Python**.
+- 🎓 Exploring Computer Science.
+- 🌱 Learning Java and Python.
 - 💻 Interested in Software Development.
-- 🧠 Improving my programming and problem-solving skills.
-- 🚀 Exploring new technologies and building projects.
+- 🧠 Developing my programming and problem-solving skills.
+- 🚀 Exploring new technologies.
 - 🎯 Working towards becoming a skilled developer.
 
 ---
 
-<!-- ================= TECH STACK ================= -->
+🛠️ Tech Stack & Tools
 
-## 🛠️ Tech Stack & Tools
-
-### Programming Languages
+Programming Languages
 
 <p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-
-### Development Tools
+<img src="https://img.shields.io/badge/Java-2563EB?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-0EA5E9?style=for-the-badge&logo=python&logoColor=white"/>
+</p>Development Tools
 
 <p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</p>
+<img src="https://img.shields.io/badge/Git-EA580C?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-334155?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-0284C7?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>---
+
+📚 Currently Exploring
+
+Area| Focus
+Java| Programming fundamentals
+Python| Programming fundamentals
+Git| Version control
+GitHub| Repository management
+VS Code| Development environment
+Computer Science| Core concepts and problem-solving
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
+🚀 Projects
 
-## 📊 GitHub Statistics
+I'm currently developing my programming knowledge and working towards building practical projects.
 
-<div align="center">
+Upcoming projects:
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=codelooplab&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+- Java-based programming projects.
+- Python learning projects.
+- Practical applications to improve problem-solving skills.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codelooplab&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=codelooplab&theme=tokyonight&hide_border=true" />
-
-</div>
+Projects will be added here as they are developed.
 
 ---
 
-<!-- ================= ACTIVITY GRAPH ================= -->
+🌱 Learning Journey
 
-## 📈 Contribution Activity
+My current learning interests:
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=codelooplab&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
-
-<!-- ================= PROJECTS ================= -->
-
-## 🚀 Featured Projects
-
-I'm building my programming skills and will showcase my projects here.
-
-| Project | Description | Technology |
-|---|---|---|
-| Coming Soon | My first programming project | Java |
-| Coming Soon | My Python learning project | Python |
-
-*More projects will be added as I continue learning and building.*
+- Java programming.
+- Python programming.
+- Data Structures and Algorithms.
+- Object-Oriented Programming.
+- Version Control with Git.
+- Collaborative development using GitHub.
+- Building real-world applications.
 
 ---
 
-<!-- ================= LEARNING ================= -->
-
-## 🌱 My Learning Journey
-
-- [x] Setting up my development environment.
-- [x] Learning Java basics.
-- [x] Starting Python programming.
-- [ ] Practising Data Structures and Algorithms.
-- [ ] Building real-world projects.
-- [ ] Exploring Open Source Contributions.
-
----
-
-<!-- ================= GOALS ================= -->
-
-## 🎯 My Goals
+🎯 Goals
 
 - Become a skilled software developer.
 - Build useful and meaningful applications.
+- Strengthen programming fundamentals.
 - Improve problem-solving abilities.
-- Learn new programming languages and tools.
+- Explore new technologies.
 - Collaborate with other developers.
+- Contribute to open-source projects as I gain experience.
 
 ---
 
-<!-- ================= CONNECT ================= -->
+🤝 Let's Connect
 
-## 🤝 Let's Connect
+I'm interested in learning, sharing ideas and connecting with fellow developers.
 
-I'm always interested in learning, sharing ideas, and connecting with fellow developers.
+<div align="center"><a href="https://github.com/codelooplab">
+<img src="https://img.shields.io/badge/GitHub-CodeLoopLab-1E293B?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+</a></div>---
 
-<p align="center">
-<a href="https://github.com/codelooplab">
-<img src="https://img.shields.io/badge/GitHub-CodeLoopLab-181717?style=for-the-badge&logo=github"/>
-</a>
-</p>
+<div align="center">LEARN. BUILD. GROW.
 
-<!-- Add your LinkedIn profile link here when ready -->
-
----
-
-<div align="center">
-
-### 💜 Learn. Build. Repeat.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:302b63,100:090979&height=100&section=footer" width="100%"/>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:1E3A5F,100:0B1120&height=110&section=footer" width="100%"/></div>
